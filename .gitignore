@@ -1,0 +1,81 @@
+# Python cache and bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Build and packaging artifacts
+build/
+dist/
+site/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Test, coverage, and type-check caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.hypothesis/
+
+# IDE and editor settings
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+
+# Environment files
+.env
+.env.local
+.env.*.local
+# Keep example env files tracked
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Temporary files and runtime data
+tmp/
+temp/
+tmp_data/
+cache/
+*.tmp
+*.bak
+*.out
+
+# User uploads and temporary media
+uploads/
+media/tmp/
+media/uploads/
+static/uploads/
+public/uploads/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project-specific generated files
+.coverage
