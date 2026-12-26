@@ -22,9 +22,7 @@ def create_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--version", action="version", version=f"%(prog)s {__version__}"
     )
-    parser.add_argument(
-        "path", nargs="?", default=".", help="要扫描的目录路径（默认：当前目录）"
-    )
+    parser.add_argument("path", nargs="?", default=".", help="要扫描的目录路径（默认：当前目录）")
     parser.add_argument(
         "--format",
         "-f",
@@ -33,9 +31,7 @@ def create_parser() -> argparse.ArgumentParser:
         help="输出格式：tree（ASCII字符）或 indent（缩进）",
     )
     parser.add_argument("--output", "-o", help="输出文件路径（默认：打印到终端）")
-    parser.add_argument(
-        "--max-depth", "-d", type=int, help="最大遍历深度（默认：无限制）"
-    )
+    parser.add_argument("--max-depth", "-d", type=int, help="最大遍历深度（默认：无限制）")
     parser.add_argument(
         "--ignore",
         "-i",

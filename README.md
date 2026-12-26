@@ -2,7 +2,7 @@
 
 Generate clean, copy-friendly folder tree text for README files and technical documentation.
 
-![Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-Apache%202.0-green)
 [![Build](https://github.com/PerryLink/folder-structure-print/actions/workflows/test.yml/badge.svg)](https://github.com/PerryLink/folder-structure-print/actions/workflows/test.yml)
 [![Star History Chart](https://api.star-history.com/svg?repos=PerryLink/folder-structure-print&type=Date)](https://star-history.com/#PerryLink/folder-structure-print&Date)
@@ -23,7 +23,7 @@ Generate clean, copy-friendly folder tree text for README files and technical do
 ## Quick Start
 
 ```bash
-pip install folder-structure-print
+pip install git+https://github.com/PerryLink/folder-structure-print.git
 folder-structure-print .
 ```
 
@@ -58,7 +58,7 @@ Apache License 2.0
 
 生成适合 README 与技术文档直接复制粘贴的目录树文本。
 
-![Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-Apache%202.0-green)
 [![Build](https://github.com/PerryLink/folder-structure-print/actions/workflows/test.yml/badge.svg)](https://github.com/PerryLink/folder-structure-print/actions/workflows/test.yml)
 [![Star History Chart](https://api.star-history.com/svg?repos=PerryLink/folder-structure-print&type=Date)](https://star-history.com/#PerryLink/folder-structure-print&Date)
@@ -79,7 +79,7 @@ Apache License 2.0
 ## 极速开始
 
 ```bash
-pip install folder-structure-print
+pip install git+https://github.com/PerryLink/folder-structure-print.git
 folder-structure-print .
 ```
 
